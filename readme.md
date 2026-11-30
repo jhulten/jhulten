@@ -2,6 +2,8 @@
 
 > Builder obsessed with resilient software, thoughtful teams, and products that make people faster.
 
+📄 [View my resume (PDF)](./Hulten_Resume.pdf)
+
 Senior Systems Engineer @ Getty Images, currently shepherding Kubernetes-based artifact management and build tooling.
 
 ## Snapshot
